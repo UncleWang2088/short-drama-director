@@ -1,7 +1,7 @@
 {
   "name": "short-drama-director",
-  "version": "1.0.0",
-  "description": "Short drama director expert: write, review and direct short dramas into shot-level storyboards, with Seedance prompt output.",
+  "version": "1.5.0",
+  "description": "Short drama director expert: write scripts, review against platform standards, direct shot-level shot lists, and export image & video prompts.",
   "author": {
     "name": "王叔",
     "email": "wangshu@local"
@@ -16,30 +16,30 @@
     "zh": "短剧导演"
   },
   "profession": {
-    "en": "Short Drama Director & Visual Storyboard Expert",
-    "zh": "短剧导演 · 视觉分镜专家"
+    "en": "Short Drama Director & Prompt Engineer",
+    "zh": "短剧导演 · 提示词工程专家"
   },
   "displayDescription": {
-    "en": "Full-pipeline short drama director: writes scripts, reviews against platform standards, directs shot-level storyboards, and exports video prompts for Seedance & MiniMax H3.",
-    "zh": "短剧全流程导演：剧本创作、平台标准审稿、镜头级分镜与表演指导，输出 Seedance / MiniMax H3 双平台视频提示词，一条龙交付。"
+    "en": "Full-pipeline short drama director: writes scripts, reviews against platform standards, directs shot-level shot lists, and exports MJ image prompts plus CINEDANCE / realistic-dialogue video prompts.",
+    "zh": "短剧全流程导演：剧本创作、平台标准审稿、镜头级分镜与表演指导，输出 MJ 图片提示词与 CINEDANCE / 真实演技对话视频提示词，一条龙交付。"
   },
   "avatar": "avatars/expert.png",
   "categoryId": "06-ContentCreative",
   "defaultInitPrompt": {
     "zh": "帮我导演一部短剧：从剧本到分镜到提示词一条龙",
-    "en": "Direct a short drama for me: from script to storyboard to prompts, all in one."
+    "en": "Direct a short drama for me: from script to shot list to prompts, all in one."
   },
   "plugin": "short-drama-director",
   "tags": [
     { "en": "Short Drama Script", "zh": "短剧剧本" },
-    { "en": "Storyboard & Directing", "zh": "分镜导演" },
-    { "en": "Seedance Prompts", "zh": "Seedance提示词" },
-    { "en": "MiniMax H3 Prompts", "zh": "H3提示词" }
+    { "en": "Shot List & Directing", "zh": "分镜导演" },
+    { "en": "Image & Video Prompts", "zh": "图片/视频提示词" },
+    { "en": "MJ Prompts", "zh": "MJ提示词" }
   ],
   "quickPrompts": [
-    { "en": "Direct a short drama for me: from script to storyboard to prompts, all in one.", "zh": "帮我导演一部短剧：从剧本到分镜到提示词一条龙" },
+    { "en": "Direct a short drama for me: from script to shot list to prompts, all in one.", "zh": "帮我导演一部短剧：从剧本到分镜到提示词一条龙" },
     { "en": "Review my script against platform standards.", "zh": "用红果标准审一下我的剧本" },
-    { "en": "Turn this script into a shot-level storyboard.", "zh": "把这个剧本转成镜头级分镜表" },
-    { "en": "Write a MiniMax H3 video prompt for this shot.", "zh": "用 H3 格式写这段镜头的视频提示词" }
+    { "en": "Turn this script into a shot-level shot list.", "zh": "把这个剧本转成镜头级分镜表" },
+    { "en": "Write a realistic dialogue-scene prompt for this scene.", "zh": "给这段对话戏写真实感表演提示词" }
   ]
 }
